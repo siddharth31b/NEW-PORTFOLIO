@@ -1,0 +1,5 @@
+- [x] Add fetch logic in app.js to retrieve project data from backend API (/api/projects)
+- [ ] Update the project section in index.html to have unique identifiers for each project item if needed
+- [ ] Dynamically update the GitHub links, titles, descriptions, and images in the project items based on fetched data
+- [ ] Add error handling for fetch failures
+- [ ] Test the integration by running the backend and frontend
